@@ -1,0 +1,3 @@
+D:\futbo\divevo\divevo\x64\Debug\divevo.vcxproj.AssemblyReference.cache
+D:\futbo\divevo\divevo\x64\Debug\divevo.MyForm.resources
+D:\futbo\divevo\divevo\x64\Debug\divevo.vcxproj.GenerateResource.cache
